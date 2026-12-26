@@ -1,44 +1,32 @@
 {
-  "generated_at_utc": "2026-12-25T01:13:36.207824+00:00",
+  "generated_at_utc": "2026-12-26T01:03:58.473959+00:00",
   "tickers": [
     "NTSK",
     "KLAR",
     "FIG",
     "NAVN"
   ],
-  "portfolio_pct": 0.891647332422675,
+  "portfolio_pct": null,
   "threshold_pct": 5.0,
   "items": [
     {
       "ticker": "NTSK",
-      "open": 39.0,
-      "last": 40.0,
-      "pct": 2.564102564102564,
-      "last_timestamp_utc": "2026-12-24T17:55:00+00:00",
+      "error": "Sem dados intraday (hoje e últimos dias).",
       "news": []
     },
     {
       "ticker": "KLAR",
-      "open": 15.199999809265137,
-      "last": 15.1850004196167,
-      "pct": -0.09868019629378315,
-      "last_timestamp_utc": "2026-12-24T17:45:00+00:00",
+      "error": "Sem dados intraday (hoje e últimos dias).",
       "news": []
     },
     {
       "ticker": "FIG",
-      "open": 14.140000343322754,
-      "last": 14.145000457763672,
-      "pct": 0.035361487408160794,
-      "last_timestamp_utc": "2026-12-24T17:45:00+00:00",
+      "error": "Sem dados intraday (hoje e últimos dias).",
       "news": []
     },
     {
       "ticker": "NAVN",
-      "open": 32.369998931884766,
-      "last": 32.71500015258789,
-      "pct": 1.0658054744737586,
-      "last_timestamp_utc": "2026-12-24T17:55:00+00:00",
+      "error": "Sem dados intraday (hoje e últimos dias).",
       "news": []
     }
   ]
