@@ -1,32 +1,48 @@
 {
-  "generated_at_utc": "2026-12-30T01:50:23.988295+00:00",
+  "generated_at_utc": "2026-12-31T01:38:51.682857+00:00",
   "tickers": [
     "NTSK",
     "KLAR",
     "FIG",
     "NAVN"
   ],
-  "portfolio_pct": null,
+  "portfolio_pct": 0.7640320153187248,
   "threshold_pct": 5.0,
   "items": [
     {
       "ticker": "NTSK",
-      "error": "Sem dados intraday (hoje e últimos dias).",
-      "news": []
+      "open": 42.5,
+      "last": 44.869998931884766,
+      "pct": 5.576468075022978,
+      "last_timestamp_utc": "2026-12-30T20:55:00+00:00",
+      "news": [
+        {
+          "error": "Falha ao buscar notícias no GDELT: The gdelt api returned a non-successful statuscode. This is the response message: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newsletter briefings: https://blog.gdeltproject.org/announcing-our-new-daily-todays-trends-on-capitol-hill-todays-media-trends-newsletter-briefings/.\n\n"
+        }
+      ]
     },
     {
       "ticker": "KLAR",
-      "error": "Sem dados intraday (hoje e últimos dias).",
+      "open": 14.5,
+      "last": 14.359999656677246,
+      "pct": -0.9655196091224407,
+      "last_timestamp_utc": "2026-12-30T20:55:00+00:00",
       "news": []
     },
     {
       "ticker": "FIG",
-      "error": "Sem dados intraday (hoje e últimos dias).",
+      "open": 14.119999885559082,
+      "last": 13.885000228881836,
+      "pct": -1.6643035310332177,
+      "last_timestamp_utc": "2026-12-30T20:55:00+00:00",
       "news": []
     },
     {
       "ticker": "NAVN",
-      "error": "Sem dados intraday (hoje e últimos dias).",
+      "open": 31.969999313354492,
+      "last": 32.005001068115234,
+      "pct": 0.10948312640757947,
+      "last_timestamp_utc": "2026-12-30T20:55:00+00:00",
       "news": []
     }
   ]
